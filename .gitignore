@@ -39,3 +39,9 @@ Thumbs.db
 
 # Challenge folder
 \[PUB\] India_runs_data_and_ai_challenge/
+
+# Large generated artifacts
+*.parquet
+*.faiss
+*.pkl
+.ipynb_checkpoints/
